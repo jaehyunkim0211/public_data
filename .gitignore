@@ -1,0 +1,21 @@
+# 데이터 (134 MB) - 노트북 실행 시 자동 다운로드되므로 git 추적 제외
+public_semiconductor_data/
+
+# 원본 v2 노트북 (사용자 요청으로 제외)
+semiconductor_equipment_timeseries_public_samples_v2.ipynb
+semiconductor_equipment_timeseries_public_samples_v2.ipynb.bak
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
